@@ -1,0 +1,9 @@
+# черновики и рабочее — сюда не попадает сайт
+drafts/
+raw/
+*.xlsx
+*.docx
+*.psd
+~$*
+Thumbs.db
+.DS_Store
